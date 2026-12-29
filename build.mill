@@ -15,7 +15,7 @@ object library {
     val catsEffect         = "2.5.5"
     val zio                = "2.1.28"
     val catsEffect3        = "3.7.1"
-    val zioHttp            = "3.11.6"
+    val zioHttp            = "3.12.1"
     val zioInteropCats     = "23.1.0.14"
     val sttp               = "4.0.27"
     val scalaTest          = "3.2.20"
